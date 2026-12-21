@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumkur’s Sip — Small Town. Big Brews.</title>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body id="home">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="cup" viewBox="0 0 56 56">
+<path d="M6 24q1 18 14 21h10q13-3 14-21ZM44 26c14-4 10 12-5 12M4 49q20 4 42 0M17 19C8 11 23 11 19 5M25 19C15 10 34 10 28 1M33 19c-6-6 6-7 3-12"/>
+</symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 15 4 10a8 8 0 1 1 16 0q0 5-8 12Z"/><circle cx="12" cy="10" r="3"/></symbol>
+</svg>
+<div class="notice"><span>Freshly brewed in Tumkur</span></div>
+<header>
+<a class="logo" href="#home"><svg><use href="#cup"/></svg>Tumkur’s Sip</a>
+<nav><a href="#home" class="active">Home</a><a href="#menu">Our Menu</a><a href="#story">Our Story</a><a href="#visit">Visit Us</a><a href="#contact">Contact</a></nav>
+<button class="bag" aria-label="Shopping bag"><svg viewBox="0 0 28 28"><path d="M5 8h18l1 17H4ZM10 11V7a4 4 0 0 1 8 0v4"/></svg><b>0</b></button>
+<a class="btn order" href="#menu">Order Now <svg style="transform:rotate(-45deg)"><use href="#arrow"/></svg></a>
+<button class="mobile" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+</header>
+<main>
+<section class="hero">
+<div class="copy">
+<div class="label">Born in Tumkur, brewed with love</div>
+<h1>Small Town.<br>Big <em>Brews.<svg viewBox="0 0 300 21" preserveAspectRatio="none"><path fill="currentColor" stroke="none" d="M1 18Q112 -9 296 10Q304 13 293 13Q125 3 6 21Z"/></svg></em></h1>
+<p>From your first morning filter coffee to your last conversation of the evening, there’s always a little more to life at Tumkur’s Sip.</p>
+<div class="actions"><a class="btn" href="#menu">Explore Our Menu <svg><use href="#arrow"/></svg></a><a class="link" href="#story">Discover Our Story</a></div>
+<div class="meta"><span><svg><use href="#pin"/></svg>Tumkur, Karnataka · India</span><a href="#menu" aria-label="Scroll down">↓</a></div>
+</div>
+<div class="photo">
+<img src="assets/hero.jpg" alt="Steaming filter coffee in a brass tumbler and dabara">
+<svg class="seal" viewBox="0 0 120 120" aria-label="Tumkur’s Sip, Karnataka">
+<circle cx="60" cy="60" r="57"/><circle cx="60" cy="60" r="35"/>
+<path id="round" d="M14 60a46 46 0 1 1 92 0a46 46 0 1 1-92 0" stroke="none"/>
+<text><textPath href="#round" textLength="287">TUMKUR’S SIP ✦ KARNATAKA ✦ </textPath></text>
+<use href="#cup" x="35" y="34" width="50" height="50" stroke-width="2"/>
+</svg>
+<div class="controls"><span>01</span><i></i>03<button aria-label="Previous photograph"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button aria-label="Next photograph"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</section>
+<div class="strip"><div>Freshly Brewed <b>✦</b> Locally Inspired <b>✦</b> Made with Care <b>✦</b> Good Coffee, Better Days <b>✦</b></div></div>
+<section id="menu" class="block">
+<div class="label">Our Menu</div><h2>Find your favourite <em>sip.</em></h2>
+<p>From familiar South Indian classics to modern café favourites, there’s a brew for every kind of day.</p>
+<div id="filters"></div><div id="products"></div>
+</section>
+<section id="story"><img src="assets/14.jpg" alt="Pouring latte art" loading="lazy"><div class="block"><div class="label">Our Story</div><h2>Good coffee. Great conversations. <em>Right here in Tumkur.</em></h2><p>In Tumkur, a tumbler of filter coffee often comes with a question. How was your day? We wanted to make a little more room for the answer.</p><p>So we brought the brass dabara and the espresso machine together, with a table for anyone between classes, catching up with friends or taking a quiet minute.</p></div></section>
+<section id="visit" class="block"><div><div class="label">Visit Us</div><h2>Meet us in <em>Tumkur.</em></h2><p>Sample pickup location and hours<br>BH Road, Tumkur, Karnataka · Daily 8 am – 9 pm</p><a class="link" href="https://www.google.com/maps/search/?api=1&query=BH+Road+Tumkur+Karnataka">View area on Google Maps ↗</a></div><img src="assets/13.jpg" alt="Sunlit café interior" loading="lazy"></section>
+</main>
+<footer id="contact"><a class="logo" href="#home"><svg><use href="#cup"/></svg>Tumkur’s Sip</a><span>Contact (demo) · <a href="mailto:hello@tumkurssip.example">hello@tumkurssip.example</a></span><a href="#home">Back to top ↑</a></footer>
+<dialog><button class="close" aria-label="Close">×</button><div id="contents"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

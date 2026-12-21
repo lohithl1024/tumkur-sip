@@ -1,0 +1,15 @@
+[
+ ["Signature Filter Coffee",49,"Hot Coffee","Strong decoction and frothy milk, served in brass."],
+ ["Classic Espresso",79,"Hot Coffee","A concentrated shot with a rich golden crema."],
+ ["Americano",89,"Hot Coffee","Espresso softened with hot water for a long, smooth sip."],
+ ["Cappuccino",119,"Hot Coffee","Espresso topped with a generous layer of milk foam."],
+ ["Café Latte",129,"Hot Coffee","Silky steamed milk with a mellow espresso finish."],
+ ["Hazelnut Latte",149,"Hot Coffee","Toasted hazelnut, espresso and steamed milk."],
+ ["Classic Cold Coffee",129,"Cold Coffee","Our creamy café classic, blended until frothy."],
+ ["Iced Mocha",159,"Cold Coffee","Chilled espresso, milk and dark chocolate over ice."],
+ ["Vanilla Cold Brew",169,"Cold Coffee","Slow-steeped coffee with a swirl of vanilla cream."],
+ ["Chocolate Frappe",179,"Cold Coffee","Blended chocolate coffee crowned with whipped cream."],
+ ["Chocolate Brownie",89,"Desserts","A fudgy centre under a crackly chocolate crust."],
+ ["Butter Croissant",99,"Snacks","Flaky golden layers of buttery pastry."],
+ ["Grilled Veg Sandwich",129,"Snacks","Crunchy vegetables and cheese in grilled bread."]
+]
