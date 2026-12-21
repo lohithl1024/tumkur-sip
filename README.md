@@ -33,3 +33,7 @@ The shopping bag stores only item indexes and quantities in local storage. POST 
 Each menu row contains name, rupee price, category and description. Keep row positions stable because they identify items in saved bags and correspond to zero-based numbered JPEGs in public/assets. Menu content is trusted project data. All products are marked vegetarian for demonstration. Verify ingredients before selling. Images are AI-generated illustrations of the proposed café and products. Local DM fonts include their license files.
 
 This is a demo with pay-at-pickup only. Before accepting real orders, replace sample contact, location and hours in index.html and app.js, verify prices and remove demo wording. Set up HTTPS, a production PHP server with public as its document root, a restricted database account, protected environment secrets, login and order rate limits, and a retention policy for customer details. Do not expose the PHP development server publicly.
+
+## Vercel deployment
+
+Vercel builds a static storefront in dist and rewrites the PHP URLs to Node functions in api/. Production uses a separate private Vercel Blob store with BLOB_READ_WRITE_TOKEN and HTTP Basic authentication for /admin.php (user admin, password from SIP_ADMIN_PASSWORD). Use a private browser window and close it to clear cached credentials. The hosted demo and local MySQL database do not sync. Use fictional contact information only.

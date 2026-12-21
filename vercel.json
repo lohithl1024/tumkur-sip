@@ -1,0 +1,9 @@
+{
+  "framework": null,
+  "buildCommand": "mkdir -p dist && cp -R public/assets public/index.html public/app.js public/style.css public/menu.json dist/",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/orders.php", "destination": "/api/orders" },
+    { "source": "/admin.php", "destination": "/api/admin" }
+  ]
+}

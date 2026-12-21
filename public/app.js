@@ -99,7 +99,7 @@ function renderBag() {
   });
 }
 function checkout(total) {
-  $('#contents').innerHTML = `<h2>Café pickup</h2><p>BH Road, Tumkur · Demo order<br>Pay ₹${total} at the café.</p>
+  $('#contents').innerHTML = `<h2>Café pickup</h2><p>BH Road, Tumkur · Demo order only. Use fictional contact details.<br>Pay ₹${total} at the café.</p>
     <form><label>Your name<input required name="customer" maxlength="80" autocomplete="name"></label>
     <label>Mobile number<input required name="phone" type="tel" pattern="[6-9][0-9]{9}" placeholder="10-digit Indian number" autocomplete="tel-national"></label>
     <p role="alert"></p><button class="btn">Place order · ₹${total}</button></form><br><button class="link">Edit bag</button>`;
